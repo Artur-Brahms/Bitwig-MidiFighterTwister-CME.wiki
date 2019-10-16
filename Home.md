@@ -1,5 +1,5 @@
-## Midi Fighter Twister - Custom-Mapping-Edition 
-## **Control Surface Script for Bitwig Studio - 2019 by Artur Brahms**
+# **Midi Fighter Twister - Custom-Mapping-Edition **
+### Control Surface Script for Bitwig Studio - 2019 by Artur Brahms
 
 # Simplified Support for the DJ-TechTools Midi Fighter Twister
 
