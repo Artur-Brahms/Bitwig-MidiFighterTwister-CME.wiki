@@ -2,7 +2,7 @@
 **Control Surface Script for Bitwig Studio | Developed by Artur Brahms**
 ***
 
-## ***
+## 
 
 - Simplified Control for DJ-TechTools Midi Fighter Twister
 - User controls freely mappable via right mouse-click "Learn Controller Assignment..."
