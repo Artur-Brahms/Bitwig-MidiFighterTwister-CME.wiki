@@ -1,0 +1,9 @@
+- Download and extract the ZIP archive.
+- Put the folder "DJ-TechTools - Midi Fighter Twister - Custom-Mapping-Edition" into the following location on your system:
+	- Mac & Linux: ~/Documents/Bitwig Studio/Controller Scripts/
+	- Windows: %Userprofile%\Documents\Bitwig Studio\Controller Scripts
+	- or the user-defined path that you have set up in Bitwig (Settings => Locations => My Controller Scripts)
+	
+- Add the Controller (Settings => Controllers => Add)
+- Select the Midi Fighter Script (DJ TechTools => Midi Fighter Twister - Custom-Mapping-Edition (by Artur Brahms))
+- Set up the MIDI-In/Out ports
