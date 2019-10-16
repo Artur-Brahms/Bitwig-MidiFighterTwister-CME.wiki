@@ -1,7 +1,6 @@
 ## Midi Fighter Twister - Custom-Mapping-Edition
 **Control Surface Script for Bitwig Studio | Developed by Artur Brahms**
 ## 
-
 - Simplified Control for DJ-TechTools Midi Fighter Twister
 - User controls freely mappable via right mouse-click "Learn Controller Assignment..."
 - Visual Feedback on Twister´s Knob-LEDs after Mapping
