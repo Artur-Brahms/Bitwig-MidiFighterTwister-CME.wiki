@@ -1,0 +1,3 @@
+- Twister´s target page (for each device) should be set, before bitwig starts
+- Mappings are device-dependent - multimap is possible
+- Device-Grouping is currently not integrated in bitwig´s api
