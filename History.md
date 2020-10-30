@@ -16,3 +16,6 @@
 - 0.5.4 / 27.Dec.2019 => Public Beta-3
 	- fixed: cc0 not assignable
 ###
+- 0.5.5 / 30.Oct.2020 => Release
+	- changes to support Bitwig v3.3
+###
